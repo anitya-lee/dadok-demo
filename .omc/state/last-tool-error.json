@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ls -la figma_screens/ | head -30 && echo \\\"===\\\" && ls design_system/ 2>/dev/null\",\"description\":\"List screen assets and design system files\"}",
+  "error": "Exit code 1\ntotal 18544\ndrwxr-xr-x@ 26 yulmu  staff     832  7 24 19:28 .\ndrwxr-xr-x@  9 yulmu  staff     288  7 24 19:53 ..\n-rw-r--r--@  1 yulmu  staff  388541  7 24 18:06 call01.png\n-rw-r--r--@  1 yulmu  staff   48366  7 24 19:28 call01_panel.png\n-rw-r--r--@  1 yulmu  staff  294963  7 24 18:06 call02.png\n-rw-r--r--@  1 yulmu  staff  286363  7 24 18:06 call03.png\n-rw-r--r--@  1 yulmu  staff  158186  7 24 18:06 call03b.png\n-rw-r--r--@  1 yulmu  staff  275774  7 24 18:06 call04.png\n-rw-r--r--@  1...",
+  "timestamp": "2026-07-24T10:56:10.750Z",
+  "retry_count": 1
+}
